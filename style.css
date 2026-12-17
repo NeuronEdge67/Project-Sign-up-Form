@@ -1,3 +1,5 @@
+@import url(https://db.onlinewebfonts.com/c/7d460b18433753a097e5bc2bad7c8dd9?family=Norse+Bold);
+
 *{
     margin: 0px;
     padding: 0px;
@@ -12,7 +14,24 @@
     border: 2px solid yellow;
     width: 40vw;
     height: 100vh;
-    background-image: url("https://images.unsplash.com/photo-1631631480669-535cc43f2327?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-image: url("https://images.pexels.com/photos/13971533/pexels-photo-13971533.jpeg");
+}
+
+.logo{
+    margin-top: 120px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100vw;
+    height: 100px;
+    background-color: black;
+    opacity: 0.5;
+}
+
+.logo p{
+    color: white;
+    font-family: "Norse Bold";
+    font-size: 70px;
 }
 
 .right{
