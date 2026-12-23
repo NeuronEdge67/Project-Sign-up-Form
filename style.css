@@ -47,18 +47,23 @@
 }
 
 .signup_section{
+    display: flex;
+    flex-direction: column;
     border: 2px solid black;
     margin-top: 70px;
 }
 
-.signup_section{
-    display: flex;
+.form_text{
+    margin: 0px 30px 20px;
+    font-weight: bolder;
+    font-size: larger;
 }
 
 form {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px 60px;
+    margin: 0px 30px;
 }
 
 .field{
