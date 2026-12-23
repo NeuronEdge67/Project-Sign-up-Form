@@ -71,3 +71,9 @@ form {
     flex-direction: column;
     gap: 6px;
 }
+
+.field input{
+    width: 180px;
+    box-sizing: border-box;
+
+}
