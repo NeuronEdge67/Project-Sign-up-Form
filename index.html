@@ -15,21 +15,36 @@
             </div>
         </div>
         <div class="right">
-            <p>This is not a real online service! You know you need something
+            <p class="intro">This is not a real online service! You know you need something
                 <br>like this in your life to help you realize your deepest dreams.
                 <br>Sign up now to get started.<br><br>You <i>know</i> you want to.
             </p>
             <div class="signup_section">
                 <p>Let's do this!</p>
-                <div class="form">
                     <form action="#" method="post">
                         <div class="field">
                             <label for="fname">FIRST NAME</label>
-                            <input type="text" name="fname" id="fname" placeholder="Charlie">
+                            <input type="text" name="fname" id="fname" placeholder="Charlie" required>
                         </div>
                         <div class="field">
                             <label for="lname">LAST NAME</label>
-                            <input type="text" name="lname" id="lname" placeholder="Kirk">
+                            <input type="text" name="lname" id="lname" placeholder="Kirk" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">EMAIL</label>
+                            <input type="email" name="email" id="email" placeholder="charliekirk@usa.cia.gov.usa" required>
+                        </div>
+                        <div>
+                            <label for="phone">PHONE NUMBER</label>
+                            <input type="tel" name="phone_number" id="phone_number" required>
+                        </div>
+                        <div class="field">
+                            <label for="password">PASSWORD</label>
+                            <input type="password" name="password" id="password" required>
+                        </div>
+                        <div class="field">
+                            <label for="confirm_password">CONFIRM PASSWORD</label>
+                            <input type="password" name="confirm_password" id="confirm_password" required>
                         </div>
                     </form>
                 </div>
